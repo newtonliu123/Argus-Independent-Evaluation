@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="624" viewBox="0 0 1020 624" font-family="Segoe UI, Arial, sans-serif" role="img"><title>Windows Task Manager and Argus 0.9.1</title>
+<rect width="100%" height="100%" fill="#f6f9fb"/>
+<text x="30" y="42" font-size="24" fill="#183752" font-weight="700">Windows Task Manager and Argus 0.9.1</text>
+<text x="30" y="74" font-size="16" fill="#183752" font-weight="400">Means on one laptop. Each metric has its own zero-based scale. Minimized and tray states differ.</text>
+<text x="300" y="113" font-size="15" fill="#183752" font-weight="700">CPU · % of all cores</text>
+<text x="545" y="113" font-size="15" fill="#183752" font-weight="700">Private working set · MiB</text>
+<text x="790" y="113" font-size="15" fill="#183752" font-weight="700">Dedicated GPU · MiB</text>
+<text x="30" y="154" font-size="16" fill="#3755ae" font-weight="700">Task Manager · visible</text>
+<rect x="300" y="137" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="137" height="18" width="129.51" rx="2" fill="#3755ae"/>
+<text x="460" y="154" font-size="16" fill="#3755ae" font-weight="700">0.432</text>
+<rect x="545" y="137" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="137" height="18" width="105.72" rx="2" fill="#3755ae"/>
+<text x="705" y="154" font-size="16" fill="#3755ae" font-weight="700">84.6</text>
+<rect x="790" y="137" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="137" height="18" width="11.25" rx="2" fill="#3755ae"/>
+<text x="950" y="154" font-size="16" fill="#3755ae" font-weight="700">18.7</text>
+<text x="30" y="200" font-size="16" fill="#00796e" font-weight="700">Argus · visible</text>
+<rect x="300" y="183" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="183" height="18" width="78.82" rx="2" fill="#00796e"/>
+<text x="460" y="200" font-size="16" fill="#00796e" font-weight="700">0.263</text>
+<rect x="545" y="183" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="183" height="18" width="80.57" rx="2" fill="#00796e"/>
+<text x="705" y="200" font-size="16" fill="#00796e" font-weight="700">64.5</text>
+<rect x="790" y="183" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="183" height="18" width="34.52" rx="2" fill="#00796e"/>
+<text x="950" y="200" font-size="16" fill="#00796e" font-weight="700">57.5</text>
+<text x="30" y="258" font-size="16" fill="#3755ae" font-weight="700">Task Manager · minimized</text>
+<rect x="300" y="241" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="241" height="18" width="99.68" rx="2" fill="#3755ae"/>
+<text x="460" y="258" font-size="16" fill="#3755ae" font-weight="700">0.332</text>
+<rect x="545" y="241" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="241" height="18" width="96.25" rx="2" fill="#3755ae"/>
+<text x="705" y="258" font-size="16" fill="#3755ae" font-weight="700">77.0</text>
+<rect x="790" y="241" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="241" height="18" width="11.21" rx="2" fill="#3755ae"/>
+<text x="950" y="258" font-size="16" fill="#3755ae" font-weight="700">18.7</text>
+<text x="30" y="304" font-size="16" fill="#00796e" font-weight="700">Argus · tray</text>
+<rect x="300" y="287" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="287" height="18" width="6.38" rx="2" fill="#00796e"/>
+<text x="460" y="304" font-size="16" fill="#00796e" font-weight="700">0.021</text>
+<rect x="545" y="287" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="287" height="18" width="36.78" rx="2" fill="#00796e"/>
+<text x="705" y="304" font-size="16" fill="#00796e" font-weight="700">29.4</text>
+<rect x="790" y="287" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="287" height="18" width="7.83" rx="2" fill="#00796e"/>
+<text x="950" y="304" font-size="16" fill="#00796e" font-weight="700">13.1</text>
+<text x="30" y="350" font-size="16" fill="#00796e" font-weight="700">Argus · tray + history</text>
+<rect x="300" y="333" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="333" height="18" width="7.24" rx="2" fill="#00796e"/>
+<text x="460" y="350" font-size="16" fill="#00796e" font-weight="700">0.024</text>
+<rect x="545" y="333" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="333" height="18" width="41.10" rx="2" fill="#00796e"/>
+<text x="705" y="350" font-size="16" fill="#00796e" font-weight="700">32.9</text>
+<rect x="790" y="333" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="333" height="18" width="7.83" rx="2" fill="#00796e"/>
+<text x="950" y="350" font-size="16" fill="#00796e" font-weight="700">13.1</text>
+<text x="30" y="396" font-size="16" fill="#00796e" font-weight="700">Argus · MCP idle</text>
+<rect x="300" y="379" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="379" height="18" width="6.09" rx="2" fill="#00796e"/>
+<text x="460" y="396" font-size="16" fill="#00796e" font-weight="700">0.020</text>
+<rect x="545" y="379" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="379" height="18" width="41.72" rx="2" fill="#00796e"/>
+<text x="705" y="396" font-size="16" fill="#00796e" font-weight="700">33.4</text>
+<rect x="790" y="379" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="379" height="18" width="7.86" rx="2" fill="#00796e"/>
+<text x="950" y="396" font-size="16" fill="#00796e" font-weight="700">13.1</text>
+<text x="30" y="442" font-size="16" fill="#00796e" font-weight="700">Argus · MCP queries</text>
+<rect x="300" y="425" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="425" height="18" width="6.87" rx="2" fill="#00796e"/>
+<text x="460" y="442" font-size="16" fill="#00796e" font-weight="700">0.023</text>
+<rect x="545" y="425" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="425" height="18" width="38.78" rx="2" fill="#00796e"/>
+<text x="705" y="442" font-size="16" fill="#00796e" font-weight="700">31.0</text>
+<rect x="790" y="425" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="425" height="18" width="7.86" rx="2" fill="#00796e"/>
+<text x="950" y="442" font-size="16" fill="#00796e" font-weight="700">13.1</text>
+<text x="30" y="500" font-size="16" fill="#00796e" font-weight="700">Installed · GPU rendering</text>
+<rect x="300" y="483" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="483" height="18" width="6.49" rx="2" fill="#00796e"/>
+<text x="460" y="500" font-size="16" fill="#00796e" font-weight="700">0.022</text>
+<rect x="545" y="483" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="483" height="18" width="75.70" rx="2" fill="#00796e"/>
+<text x="705" y="500" font-size="16" fill="#00796e" font-weight="700">60.6</text>
+<rect x="790" y="483" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="483" height="18" width="139.75" rx="2" fill="#00796e"/>
+<text x="950" y="500" font-size="16" fill="#00796e" font-weight="700">232.9</text>
+<text x="30" y="546" font-size="16" fill="#00796e" font-weight="700">Installed · software rendering</text>
+<rect x="300" y="529" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="529" height="18" width="6.80" rx="2" fill="#00796e"/>
+<text x="460" y="546" font-size="16" fill="#00796e" font-weight="700">0.023</text>
+<rect x="545" y="529" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="529" height="18" width="77.02" rx="2" fill="#00796e"/>
+<text x="705" y="546" font-size="16" fill="#00796e" font-weight="700">61.6</text>
+<rect x="790" y="529" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="529" height="18" width="0.00" rx="2" fill="#00796e"/>
+<text x="950" y="546" font-size="16" fill="#00796e" font-weight="700">0.0</text>
+<text x="30" y="598" font-size="15" fill="#183752" font-weight="400">Argus 0.9.1 · Service included for all Argus rows. No subtraction of system baselines.</text>
+</svg>

@@ -1,0 +1,16 @@
+# Only study documents, numeric exports, charts and reviewed scripts belong here.
+*
+!/.gitignore
+!/README.md
+!/README.zh-TW.md
+!/MANIFEST.sha256
+!/docs/
+!/docs/*.md
+!/data/
+!/data/*.csv
+!/figures/
+!/figures/*.csv
+!/figures/*.svg
+!/scripts/
+!/scripts/*.py
+!/scripts/*.mjs
