@@ -4,14 +4,14 @@
 
 ## Current state
 
-**Argus 0.9.1 is installed. Ctrl + Shift + Esc still opens Windows Task Manager.** Replacement was enabled twice and worked, then was reverted when the installed build held more GPU memory than the study allows. Software rendering was tested as a remedy. Turning replacement on again needs the operator to approve a Windows prompt, and that had not happened when this was written.
+**Argus 0.9.1 is installed, and Ctrl + Shift + Esc opens it.** Replacement was enabled twice and worked, then was reverted when the installed build held more GPU memory than the study allows. After software rendering brought it within the limits, the operator enabled replacement a third time. A final 305-second run with replacement on passed.
 
 | Component | State |
 |---|---|
 | Argus application | Installed, matches the verified portable file |
 | ArgusPrivileged service | Running, automatic start, LocalSystem |
 | PawnIO driver | 2.2.0, unchanged by the installation |
-| Task Manager replacement | Off. An empty registry key remains in both views, with no redirect value |
+| Task Manager replacement | On. Both registry views point to the official launcher |
 | History, close to tray | On |
 | Hardware acceleration | Off, changed by this study |
 | Kernel sensors, update checks | On, chosen by the operator |
@@ -24,8 +24,8 @@
 |---|---|---|
 | Original entry | Observed | Both registry views had no `taskmgr.exe` key. The native program opened. |
 | Official installer | Success, exit code 0 | It refreshed the existing service. Application and service digests matched the portable file. |
-| Replacement | Worked twice | The official setting wrote the same launcher command to both registry views. |
-| Shortcut | Worked | The operator pressed Ctrl + Shift + Esc. The launcher ran and the hidden Argus window came back. |
+| Replacement | Worked three times | The official setting wrote the same launcher command to both registry views. |
+| Shortcut | Worked | The operator pressed Ctrl + Shift + Esc. The launcher ran and the hidden Argus window came back. After the third activation the operator confirmed that the shortcut opened Argus. The observer saw the window return and no native Task Manager, but its sampling missed the short-lived launcher that time. |
 | Fallback | **One failure path only** | With the recovery record briefly unreadable, the launcher opened Windows Task Manager and logged the error. The lock was then released and the file was unchanged. |
 | Recovery | Worked twice, exit code 0 | The official recovery tool removed the redirect. Native Task Manager opened after the first recovery. |
 | Uninstall | **Not tested** | No claim is made about what it leaves behind. |
@@ -34,7 +34,7 @@ Three earlier fallback attempts did not produce a valid test. Two could not lock
 
 Win + R, the taskbar menu and Ctrl + Alt + Del were not each confirmed separately. They are expected to follow the same redirect, because it applies to every start of `taskmgr.exe`.
 
-## Why replacement was reverted
+## Why replacement was reverted earlier
 
 After the window had been opened and closed to the tray, the interface kept about 233 MiB of dedicated GPU memory. The acceptance rule was no clearly unnecessary GPU memory. Following the operator's standing instruction, the native entry was restored first and the cause was examined afterwards.
 

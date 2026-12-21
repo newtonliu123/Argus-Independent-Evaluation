@@ -51,7 +51,7 @@ def label(x,y,s,size=16,fill='#183752',bold=False):
 def save(name,title,H,parts):
     content=[f'<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="{H}" viewBox="0 0 1020 {H}" font-family="Segoe UI, Arial, sans-serif" role="img"><title>{html.escape(title)}</title>', '<rect width="100%" height="100%" fill="#f6f9fb"/>',label(30,42,title,24,bold=True),*parts,'</svg>']
     (out/name).write_text('\n'.join(content)+'\n','utf8')
-labels={'B':'Task Manager · visible','D+':'Argus · visible','C':'Task Manager · minimized','E+':'Argus · tray','F+':'Argus · tray + history','G+':'Argus · MCP idle','H+':'Argus · MCP queries','InstalledGPU':'Installed · GPU rendering','Installed':'Installed · software rendering'}
+labels={'B':'Task Manager · visible','D+':'Argus · visible','C':'Task Manager · minimized','E+':'Argus · tray','F+':'Argus · tray + history','G+':'Argus · MCP idle','H+':'Argus · MCP queries','InstalledGPU':'Installed · GPU rendering','Installed':'Installed · software rendering','InstalledReplaced':'Installed · replacement on'}
 p=[label(30,74,'Means on one laptop. Each metric has its own zero-based scale. Minimized and tray states differ.',16),label(300,113,'CPU · % of all cores',15,bold=True),label(545,113,'Private working set · MiB',15,bold=True),label(790,113,'Dedicated GPU · MiB',15,bold=True)]
 y=154
 for k,title in labels.items():

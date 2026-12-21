@@ -12,10 +12,10 @@ Argus was light in the background on this machine, and no malicious behavior was
 |---|---|---|
 | Security and privacy | **CONDITIONAL PASS** | No malicious operation or exploitable defect confirmed. The files have no Windows publisher signature, the build was not reproduced, and the optional service runs with SYSTEM rights. |
 | Background resources, default rendering | **FAIL** on GPU memory | About 233 MiB dedicated GPU memory in the tray after the window was used. CPU and RAM were within limits. |
-| Background resources, software rendering | **PASS** | Three 305-second runs: mean CPU 0.023%, dedicated GPU memory 0, private working set 61.6 MiB on average and 95.6 MiB at most. |
+| Background resources, software rendering | **PASS** | Three 305-second runs: mean CPU 0.023%, dedicated GPU memory 0, private working set 61.6 MiB on average and 95.6 MiB at most. One more run with replacement on also passed. |
 | Stability | **PASS** within the tested hour | No sustained growth in 3,610 seconds. A slow leak cannot be ruled out. |
 | Compatibility | **PASS** for what could be tested | Controller input, the vendor library and wired routing worked. Wireless routing and other vendor features were not tested. |
-| Replacing Task Manager | **Works, currently off** | Shortcut, one fallback path and recovery worked. It was reverted because of the GPU memory finding. Uninstall was not tested. |
+| Replacing Task Manager | **Works, now on** | Shortcut, one fallback path and recovery worked. It was reverted for the GPU memory finding, then enabled again with software rendering. Uninstall was not tested. |
 
 ![Mean CPU, private working set and dedicated GPU memory](figures/comparison.svg)
 
@@ -85,3 +85,9 @@ python scripts/check_release.py
 - Leave AI access off. Process and history data can reveal private work.
 - Install the privileged service only if you want Task Manager replacement or its advanced features. Basic monitoring works without it.
 - Get Argus from its [official release page](https://github.com/Ray-lea/Argus/releases/tag/v0.9.1). This repository contains no Argus files.
+
+## Reuse and citation
+
+You may share and adapt the reports, data and charts under [CC BY 4.0](LICENSE), as long as you give credit, link to this repository and say whether you changed anything. The code in `scripts` is under the [MIT License](LICENSE-MIT). Argus itself has its own license, [AGPL-3.0-or-later](https://github.com/Ray-lea/Argus/blob/v0.9.1/LICENSE).
+
+Suggested citation: *Argus 0.9.1: an independent evaluation*, Argus-Independent-Evaluation, December 2026.

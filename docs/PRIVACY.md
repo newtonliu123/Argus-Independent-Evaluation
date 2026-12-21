@@ -38,4 +38,4 @@ Pattern searches can miss information they were not written to find. The files w
 
 Argus is licensed by its authors under [AGPL-3.0-or-later](https://github.com/Ray-lea/Argus/blob/v0.9.1/LICENSE). This repository contains no Argus source file or binary. It refers to file paths and line numbers in the public source. Product names belong to their owners, and this study is not affiliated with them.
 
-No license has been chosen for the study's own documents, data and scripts. Until the owner adds one, default copyright applies.
+The study's own reports, data and charts are licensed under [CC BY 4.0](../LICENSE). Its scripts are licensed under the [MIT License](../LICENSE-MIT). Neither license covers Argus, other third-party software, or product names.

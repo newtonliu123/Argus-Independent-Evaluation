@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="624" viewBox="0 0 1020 624" font-family="Segoe UI, Arial, sans-serif" role="img"><title>Windows Task Manager and Argus 0.9.1</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="670" viewBox="0 0 1020 670" font-family="Segoe UI, Arial, sans-serif" role="img"><title>Windows Task Manager and Argus 0.9.1</title>
 <rect width="100%" height="100%" fill="#f6f9fb"/>
 <text x="30" y="42" font-size="24" fill="#183752" font-weight="700">Windows Task Manager and Argus 0.9.1</text>
 <text x="30" y="74" font-size="16" fill="#183752" font-weight="400">Means on one laptop. Each metric has its own zero-based scale. Minimized and tray states differ.</text>
@@ -95,5 +95,15 @@
 <rect x="790" y="529" height="18" width="150" rx="3" fill="#dfe8ee"/>
 <rect x="790" y="529" height="18" width="0.00" rx="2" fill="#00796e"/>
 <text x="950" y="546" font-size="16" fill="#00796e" font-weight="700">0.0</text>
-<text x="30" y="598" font-size="15" fill="#183752" font-weight="400">Argus 0.9.1 · Service included for all Argus rows. No subtraction of system baselines.</text>
+<text x="30" y="592" font-size="16" fill="#00796e" font-weight="700">Installed · replacement on</text>
+<rect x="300" y="575" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="300" y="575" height="18" width="6.53" rx="2" fill="#00796e"/>
+<text x="460" y="592" font-size="16" fill="#00796e" font-weight="700">0.022</text>
+<rect x="545" y="575" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="545" y="575" height="18" width="82.29" rx="2" fill="#00796e"/>
+<text x="705" y="592" font-size="16" fill="#00796e" font-weight="700">65.8</text>
+<rect x="790" y="575" height="18" width="150" rx="3" fill="#dfe8ee"/>
+<rect x="790" y="575" height="18" width="0.00" rx="2" fill="#00796e"/>
+<text x="950" y="592" font-size="16" fill="#00796e" font-weight="700">0.0</text>
+<text x="30" y="644" font-size="15" fill="#183752" font-weight="400">Argus 0.9.1 · Service included for all Argus rows. No subtraction of system baselines.</text>
 </svg>

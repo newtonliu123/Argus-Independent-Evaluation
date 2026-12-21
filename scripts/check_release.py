@@ -11,7 +11,7 @@ for line in manifest.read_text(encoding='utf8').splitlines():
     assert root in path.parents and path.is_file() and not (root/name).is_symlink()
     content=path.read_bytes()
     assert hashlib.sha256(content).hexdigest()==sha,name
-    assert path.suffix in ('.md','.csv','.svg','.py','.mjs') or name=='.gitignore'
+    assert path.suffix in ('.md','.csv','.svg','.py','.mjs') or name in ('.gitignore','LICENSE','LICENSE-MIT')
     text=content.decode('utf8')
     assert '\x00' not in text and '\ufffd' not in text,name
     files[name]=text

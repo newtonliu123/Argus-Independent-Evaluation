@@ -3,6 +3,8 @@
 !/.gitignore
 !/README.md
 !/README.zh-TW.md
+!/LICENSE
+!/LICENSE-MIT
 !/MANIFEST.sha256
 !/docs/
 !/docs/*.md

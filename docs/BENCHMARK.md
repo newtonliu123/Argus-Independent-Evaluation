@@ -52,14 +52,16 @@ The portable tray runs started hidden and never drew a window. After installatio
 | Software rendering, run 2 | 0.021 | 0.098 | 74.81 | 135.13 | 0 | 0 | 1,306 |
 | Software rendering, run 3 | 0.022 | 0.098 | 16.36 | 133.23 | 0 | 0 | 1,303 |
 | **Software rendering, all 915 samples** | **0.023** | **0.098** | **61.62** | **134.84** | **0.0049** | **0** | **1,309** |
+| Software rendering, replacement on, one run | 0.022 | 0.098 | 65.83 | 149.73 | 0 | 0 | 1,384 |
 
 - **Default rendering failed the GPU memory criterion.** The limit was no clearly unnecessary use. About 233 MiB for a hidden window is a clear excess, and a separate per-process reading attributed it to the interface. CPU and RAM passed.
-- **Software rendering passed every background limit.** Private working set peaked at 95.60 MiB, above the 50 MB ideal and below the 150 MB limit. No network endpoint was sampled in the three runs. Process writes averaged about 1.6 KiB/s.
+- **Software rendering passed every background limit.** Private working set peaked at 95.60 MiB, above the 50 MB ideal and below the 150 MB limit. No network endpoint was sampled in these three runs. Process writes averaged about 1.6 KiB/s.
 - **The cost is RAM, at least at first.** Private working set was about 93 MiB until it was trimmed during run 2, then about 16 MiB. The mean of 61.62 MiB mixes both states, so read the individual runs. The setting may also use more CPU while the window is visible, which was not measured.
+- **With Task Manager replacement on, the result still passed.** Private working set peaked at 68.54 MiB and no network endpoint was sampled. Private bytes were about 16 MiB higher than in the runs before it, after the window had been reopened. Within the run they fell slightly. One run cannot show whether repeated window use adds memory.
 - One sample in run 1 shows brief activity, with a CPU peak of 1.17% and a GPU reading of 4.47%. It is included.
 - Windows still listed about 26 MiB of committed GPU memory with software rendering, although dedicated and shared use were both zero.
 
-The two modes are not a controlled pair. GPU rendering has one full run in one process, and replacement was turned off after 58 of its 305 samples. Software rendering has three consecutive runs in a new process, with replacement off throughout. Kernel sensors and update checks, which the operator enabled, were on in all four runs and off in the portable cases. The GPU-rendering run may not have lasted long enough to show the later trimming. A shorter interrupted run with GPU rendering is in the data and marked excluded.
+The two modes are not a controlled pair. GPU rendering has one full run in one process, and replacement was turned off after 58 of its 305 samples. Software rendering has three consecutive runs in a new process, with replacement off throughout. The final run reused that process after the window had been reopened and replacement turned on. Kernel sensors and update checks, which the operator enabled, were on in all five runs and off in the portable cases. The GPU-rendering run may not have lasted long enough to show the later trimming. A shorter interrupted run with GPU rendering is in the data and marked excluded.
 
 ## One-hour run
 
@@ -74,7 +76,7 @@ The two modes are not a controlled pair. GPU rendering has one full run in one p
 
 The working set drops after about ten hidden minutes, which matches the trimming code in `src-gpui/src/memory_pressure.rs` 176–186. Trimming moves pages out of the working set. It does not free private bytes. No sustained growth appeared. **One hour cannot rule out a slow leak**, or one triggered by sleep, page changes or days of use.
 
-An earlier attempt was cut off after 3,370 samples when Task Manager appeared. It is kept in the data as run-45 and excluded here.
+An earlier attempt was cut off after 3,370 samples when Task Manager appeared. It is kept in the data as run-46 and excluded here.
 
 ## Mixed load
 

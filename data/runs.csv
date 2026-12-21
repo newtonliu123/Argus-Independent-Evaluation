@@ -43,9 +43,10 @@ run-41,InstalledGPU,incomplete_or_pilot,39
 run-42,Installed,included,305
 run-43,Installed,included,305
 run-44,Installed,included,305
-run-45,J,incomplete_or_pilot,3370
-run-46,J+,included,3610
-run-47,K+,included,305
+run-45,InstalledReplaced,included,305
+run-46,J,incomplete_or_pilot,3370
+run-47,J+,included,3610
 run-48,K+,included,305
 run-49,K+,included,305
-run-50,pilot,no_samples,0
+run-50,K+,included,305
+run-51,pilot,no_samples,0
